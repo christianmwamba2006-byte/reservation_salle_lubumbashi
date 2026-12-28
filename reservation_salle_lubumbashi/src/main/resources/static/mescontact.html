@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Contacts</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Lien vers Bootstrap 5 (CSS) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Lien vers les icônes Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <style>
+        /* CSS Personnalisé et épuré */
+        body {
+            background-color: #f8f9fa;
+            font-family: Arial, sans-serif;
+            color: #2c3e50;
+        }
+
+        .contact-container {
+            max-width: 500px;
+            margin: 80px auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .contact-title {
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+
+        .contact-text {
+            color: #7f8c8d;
+            margin-bottom: 30px;
+        }
+
+        /* Bouton WhatsApp Vert */
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+            font-weight: bold;
+            padding: 14px 24px;
+            border-radius: 4px; /* Reste carré/légèrement adouci pour le style */
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-size: 1.1rem;
+            width: 100%;
+            transition: all 0.3s ease;
+            border: none;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1ea952;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        /* Statut de disponibilité */
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.85rem;
+            color: #27ae60;
+            background-color: rgba(39, 174, 96, 0.1);
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 25px;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #27ae60;
+            border-radius: 50%;
+            display: inline-block;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.9); opacity: 1; }
+            50% { transform: scale(1.2); opacity: 0.5; }
+            100% { transform: scale(0.9); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVBAR -->
+
+<div id="navbar-container"></div>
+
+    <div class="container px-3">
+        <div class="contact-container">
+            
+            <!-- Petite bulle de statut en JS / CSS -->
+            <div class="status-badge">
+                <span class="status-dot"></span>
+                <span id="statutTexte">Nous sommes en ligne</span>
+            </div>
+
+            <h1 class="contact-title">Nos Contacts</h1>
+            <p class="contact-text">
+                Une question sur une salle ou besoin d'aide ? <br>
+                Discutez instantanément avec notre équipe sur WhatsApp.
+            </p>
+
+            <!-- LIEN WHATSAPP 
+                 Remplacez le 1234567890 par votre numéro avec l'indicatif pays (ex: 33600000000 pour la France)
+                 Le 'text=' contient le message pré-rempli pour votre client.
+            -->
+            <a href="https://wa.me/0995774180?text=Bonjour,%20je%20souhaite%20avoir%20des%20informations%20sur%20vos%20salles." 
+               target="_blank" 
+               class="btn-whatsapp" 
+               id="whatsappLink">
+                <i class="bi bi-whatsapp" style="font-size: 1.3rem;"></i>
+                Nous contacter via WhatsApp
+            </a>
+
+        </div>
+    </div>
+
+    <!-- Script JavaScript discret -->
+    <script>
+        document.getElementById('whatsappLink').addEventListener('click', function(e) {
+            // Optionnel : Vous pouvez ajouter un script ici pour suivre les clics (analytics)
+            console.log("L'utilisateur a cliqué sur le lien WhatsApp.");
+        });
+
+        // Petit bonus JS : Modifie dynamiquement le message selon l'heure (ex: message de nuit)
+        const heure = new Date().getHours();
+        const statutTexte = document.getElementById('statutTexte');
+        
+        if (heure >= 20 || heure < 7) {
+            statutTexte.textContent = "Réponse demain matin";
+            document.querySelector('.status-dot').style.backgroundColor = '#f39c12';
+            document.querySelector('.status-badge').style.backgroundColor = 'rgba(243, 156, 18, 0.1)';
+            document.querySelector('.status-badge').style.color = '#f39c12';
+        }
+    </script>
+    <script src="js/navbarLoader.js"></script>
+
+</body>
+</html>

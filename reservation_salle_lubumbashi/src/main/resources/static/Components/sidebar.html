@@ -1,0 +1,71 @@
+
+<div class="card border-0 shadow-sm rounded-4 p-3 bg-white d-none d-lg-block">
+   
+    <!-- En-tête Profil -->
+    <div class="text-center py-3">
+        <img src="images/default-user.png" id="avatarSidebar" alt="Avatar" class="rounded-circle mb-2 border" width="80" height="80">
+        <h6 class="fw-bold mb-0" id="nomUtilisateurSidebar">salut, Utilisateur</h6>
+        <small class="badge bg-danger mt-1" id="badgeRoleSidebar">GUEST</small>
+    </div>
+
+    <hr class="text-muted opacity-25 my-2">
+
+    <!-- Liste des Menus -->
+    <div class="nav flex-column nav-pills custom-sidebar mt-2">
+
+        <!-- ================= 1. MENU COMMUN (Visible par TOUS) ================= -->
+        <div id="menuCommun" class="w-100">
+            <a href="profil.html" class="nav-link d-flex align-items-center mb-1">
+                <i class="bi bi-person me-3"></i> Mon Profil
+            </a>
+            <!-- Tu pourras ajouter "Notifications" ou tout autre lien commun ici -->
+        </div>
+
+        <!-- ================= 2. MENU CLIENT ================= -->
+        <div id="menuClient" class="w-100">
+            <a href="mesReservationClient.html" class="nav-link d-flex align-items-center mb-1">
+                <i class="bi bi-calendar-check me-3"></i> Mes Réservations
+            </a>
+            <a href="favoris.html" class="nav-link d-flex align-items-center mb-1">
+                <i class="bi bi-heart me-3"></i> Mes Favoris
+            </a>
+            <a href="dashboardClient.html" class="nav-link d-flex align-items-center mb-1">
+                <i class="bi bi-speedometer2 me-3"></i> Tableau de bord
+            </a>
+        </div>
+
+        <!-- ================= 3. MENU PROPRIETAIRE ================= -->
+        <div id="menuProprietaire" class="w-100">
+            <a href="dashboard.html" class="nav-link d-flex align-items-center mb-1">
+                <i class="bi bi-inbox me-3"></i>Tableau de bord
+            </a>
+            <a href="mesSalles.html" class="nav-link d-flex align-items-center mb-1">
+                <i class="bi bi-building me-3"></i> Mes Salles
+            </a>
+            <a href="ajouterSalle.html" class="nav-link d-flex align-items-center mb-1">
+                <i class="bi bi-plus-circle me-3"></i> Ajouter une salle
+            </a>
+            <a href="reservation.html" class="nav-link d-flex align-items-center mb-1">
+                <i class="bi bi-inbox me-3"></i> Demandes de réservation
+            </a>
+            <a href="mesReservationClient.html" class="nav-link d-flex align-items-center mb-1">
+                <i class="bi bi-inbox me-3"></i> mes reservation
+            </a>
+            
+        </div>
+
+        <!-- ================= 4. MENU ADMIN ================= -->
+        <div id="menuAdmin" class="w-100">
+            <a href="adminUtilisateurs.html" class="nav-link d-flex align-items-center mb-1">
+                <i class="bi bi-people me-3"></i> Gestion Utilisateurs
+            </a>
+            <a href="adminSalles.html" class="nav-link d-flex align-items-center mb-1">
+                <i class="bi bi-shield-check me-3"></i> Valider les salles
+            </a>
+            <a href="adminStatistiques.html" class="nav-link d-flex align-items-center mb-1">
+                <i class="bi bi-bar-chart-line me-3"></i> Rapports & Stats
+            </a>
+        </div>
+
+    </div>
+</div>

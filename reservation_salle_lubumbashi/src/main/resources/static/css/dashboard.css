@@ -1,0 +1,164 @@
+/* ==========================
+   STYLE GENERAL
+========================== */
+
+body{
+
+    background:#f5f6fa;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    color:#333;
+
+}
+
+
+/* ==========================
+   TITRE
+========================== */
+
+h2{
+
+    font-weight:bold;
+
+    color:#222;
+
+}
+
+h4{
+
+    font-weight:600;
+
+    color:#333;
+
+    margin-bottom:20px;
+
+}
+
+h5{
+
+    color:#777;
+
+    font-size:16px;
+
+}
+
+/* ==========================
+   CARTES
+========================== */
+
+.card{
+
+    border:none;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.06);
+
+}
+
+.card-body{
+
+    padding:30px;
+
+}
+
+/* ==========================
+   COMPTEURS
+========================== */
+
+#totalEspaces,
+#espacesPublies,
+#espacesFavoris{
+
+    font-size:40px;
+
+    font-weight:bold;
+
+    color:#9f2b2b;
+
+}
+
+/* ==========================
+   MESSAGES
+========================== */
+
+.text-muted{
+
+    color:#888 !important;
+
+    font-size:15px;
+
+}
+
+/* ==========================
+   GRAPHIQUE
+========================== */
+
+canvas{
+
+    width:100% !important;
+
+    max-height:350px;
+
+}
+
+/* ==========================
+   BOUTONS
+========================== */
+
+.btn-light{
+
+    border-radius:8px;
+
+    padding:8px 16px;
+
+}
+
+.btn-light:hover{
+
+    background:#ececec;
+
+}
+
+/* ==========================
+   NOTIFICATIONS
+========================== */
+
+.badge{
+
+    font-size:10px;
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    .card-body{
+
+        padding:20px;
+
+    }
+
+    h2{
+
+        font-size:26px;
+
+    }
+
+    #totalEspaces,
+    #espacesPublies,
+    #espacesFavoris{
+
+        font-size:32px;
+
+    }
+
+}
+/* Applique la police à TOUT le site (textes, titres, boutons, champs) */
+*, body, button, input, select, textarea {
+    font-family: 'Comic Neue', 'Comic Sans MS', 'Comic Sans', cursive, sans-serif !important;
+}

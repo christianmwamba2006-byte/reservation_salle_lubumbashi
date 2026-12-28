@@ -1,0 +1,17 @@
+/* Applique la police à TOUT le site (textes, titres, boutons, champs) */
+*, body, button, input, select, textarea {
+    font-family: 'Comic Neue', 'Comic Sans MS', 'Comic Sans', cursive, sans-serif !important;
+}
+/* Par défaut (Mobile et Tablette) : Caché */
+.custom-sidebar-container, 
+.sidebar-card {
+  display: none !important;
+}
+
+/* À partir des écrans d'ordinateur (ex: 992px et plus) : Visible */
+@media (min-width: 992px) {
+  .custom-sidebar-container, 
+  .sidebar-card {
+    display: block !important;
+  }
+}

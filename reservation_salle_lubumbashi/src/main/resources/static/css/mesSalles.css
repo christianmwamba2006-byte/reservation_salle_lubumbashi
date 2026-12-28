@@ -1,0 +1,150 @@
+body{
+
+    background:#f5f7fb;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.navbar{
+
+    background:hsl(210, 6%, 94%);
+    box-shadow:0 2px 10px rgb(7, 7, 7);
+
+}
+
+.card{
+
+    border:none;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.photoSalle{
+
+    width:100%;
+
+    height:230px;
+
+    object-fit:cover;
+
+}
+
+.card-body{
+
+    padding:22px;
+
+}
+
+.card-title{
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    margin-bottom:18px;
+
+}
+
+.info{
+
+    margin-bottom:10px;
+
+    color:#555;
+
+}
+
+.info i{
+
+    color:#dc3545;
+
+    margin-right:8px;
+
+}
+
+.prix{
+
+    color:#dc3545;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    margin-top:15px;
+
+}
+
+.badge{
+
+    font-size:14px;
+
+    padding:8px 18px;
+
+    border-radius:20px;
+
+}
+
+.actions{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-top:25px;
+
+}
+
+.actions .btn{
+
+    flex:1;
+
+    border-radius:10px;
+
+}
+
+#recherche{
+
+    height:48px;
+
+    border-radius:10px;
+
+}
+
+.btn-danger{
+
+    border-radius:10px;
+
+}
+
+@media(max-width:768px){
+
+.actions{
+
+flex-direction:column;
+
+}
+
+.photoSalle{
+
+height:200px;
+
+}
+
+}
+/* Applique la police à TOUT le site (textes, titres, boutons, champs) */
+*, body, button, input, select, textarea {
+    font-family: 'Comic Neue', 'Comic Sans MS', 'Comic Sans', cursive, sans-serif !important;
+}
